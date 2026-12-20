@@ -1,7 +1,0 @@
-1. Choose a role — Use a registered email and a single-use verification code. The local demo shows the code on screen.
-2. Set the rubric — Finale criteria can be edited, reordered or disabled before freezing. Online judging already has a frozen version.
-3. Open assigned evaluations — Choose CardioFive in the Online round. The score is calculated again by the server.
-4. Resume a draft — The first three marks were saved. The judge can complete the remaining fields and confirm submission.
-5. Monitor progress — A submitted record is locked. The organizer can inspect its history, reopen it with a reason or export results.
-6. Inspect a locked score — CardioFive scored 85 out of 100. Only an authorized organizer can reopen a submitted score.
-Verified Judge evaluation. Demo database will be removed.
