@@ -1,0 +1,18 @@
+> techfiesta-ps03@1.0.0 test
+> node --test tests/scores.test.js
+
+✔ Ownership, round, rubric and admin-only controls are enforced (712.184661ms)
+✔ Missing, repeated, foreign, negative, non-numeric and over-limit marks fail (249.426617ms)
+✔ An incomplete draft persists after sign-out. Stale writes are rejected (121.082737ms)
+✔ Two simultaneous submissions lock once. Reopen requires admin and a reason (84.826023ms)
+✔ Independent finale configuration, order, inactive criteria, freeze and stale editing (87.510561ms)
+✔ Version changes preserve earlier submissions and drafts. New work uses new maxima (97.79724ms)
+✔ PS 4 JSON and CSV export only submitted results and retain the expected judge list (66.881503ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1997.628028
